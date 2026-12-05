@@ -1,1 +1,1 @@
-[{"uid":"8e2d9e3e586de12c","name":"Verify user can add a book successfully","time":{"start":1796325044380,"stop":1796325045474,"duration":1094},"status":"failed","severity":"critical"}]
+[{"uid":"89dc3bd6e4278319","name":"Verify user can add a book successfully","time":{"start":1796430307094,"stop":1796430443034,"duration":135940},"status":"broken","severity":"critical"}]
