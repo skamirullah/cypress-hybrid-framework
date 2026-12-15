@@ -1,4 +1,0 @@
-"Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
-"broken","Mon Dec 14 07:17:02 UTC 2026","Mon Dec 14 07:17:08 UTC 2026","6130","","UI Automation Suite","","","","should login successfully with valid credentials",""
-"broken","Mon Dec 14 07:17:10 UTC 2026","Mon Dec 14 07:17:16 UTC 2026","5905","","UI Automation Suite","","","","should search the product",""
-"broken","Mon Dec 14 07:16:55 UTC 2026","Mon Dec 14 07:17:01 UTC 2026","6287","","UI Automation Suite","","","","should check cart for empty",""

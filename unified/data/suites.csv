@@ -1,5 +1,2 @@
 "Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
-"broken","Mon Dec 14 07:17:02 UTC 2026","Mon Dec 14 07:17:08 UTC 2026","6130","","UI Automation Suite","","","","should login successfully with valid credentials",""
-"failed","Mon Dec 14 07:17:19 UTC 2026","Mon Dec 14 07:17:21 UTC 2026","1467","API Automation Suite","Book API Tests","com.skamirullah.tests.AddBookTest","com.skamirullah.tests.AddBookTest","shouldAddBookSuccessfully","Verify user can add a book successfully",""
-"broken","Mon Dec 14 07:16:55 UTC 2026","Mon Dec 14 07:17:01 UTC 2026","6287","","UI Automation Suite","","","","should check cart for empty",""
-"broken","Mon Dec 14 07:17:10 UTC 2026","Mon Dec 14 07:17:16 UTC 2026","5905","","UI Automation Suite","","","","should search the product",""
+"failed","Tue Dec 15 13:52:30 UTC 2026","Tue Dec 15 13:52:31 UTC 2026","1463","API Automation Suite","Book API Tests","com.skamirullah.tests.AddBookTest","com.skamirullah.tests.AddBookTest","shouldAddBookSuccessfully","Verify user can add a book successfully",""
