@@ -1,4 +1,4 @@
 "Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
-"broken","Sat Dec 26 21:14:31 UTC 2026","Sat Dec 26 21:14:38 UTC 2026","6336","","UI Automation Suite","","","","should check cart for empty",""
-"broken","Sat Dec 26 21:14:47 UTC 2026","Sat Dec 26 21:14:53 UTC 2026","6000","","UI Automation Suite","","","","should login successfully with valid credentials",""
-"broken","Sat Dec 26 21:14:39 UTC 2026","Sat Dec 26 21:14:45 UTC 2026","6043","","UI Automation Suite","","","","should search the product",""
+"broken","Sun Dec 27 21:42:45 UTC 2026","Sun Dec 27 21:42:51 UTC 2026","6045","","UI Automation Suite","","","","should search the product",""
+"broken","Sun Dec 27 21:42:37 UTC 2026","Sun Dec 27 21:42:43 UTC 2026","5896","","UI Automation Suite","","","","should login successfully with valid credentials",""
+"broken","Sun Dec 27 21:42:30 UTC 2026","Sun Dec 27 21:42:36 UTC 2026","6235","","UI Automation Suite","","","","should check cart for empty",""
