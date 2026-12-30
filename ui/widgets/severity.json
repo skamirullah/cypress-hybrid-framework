@@ -1,1 +1,1 @@
-[{"uid":"fb92600aa4ba59c8","name":"should check cart for empty","time":{"start":1798585055776,"stop":1798585061881,"duration":6105},"status":"broken","severity":"normal"},{"uid":"3e6c9f7514669901","name":"should search the product","time":{"start":1798585063558,"stop":1798585069677,"duration":6119},"status":"broken","severity":"normal"},{"uid":"c789fbeada930c06","name":"should login successfully with valid credentials","time":{"start":1798585071473,"stop":1798585077560,"duration":6087},"status":"broken","severity":"normal"}]
+[]
